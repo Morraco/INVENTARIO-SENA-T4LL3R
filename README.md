@@ -1,3 +1,3 @@
-﻿-- README del proyecto
 -- Sistema de Inventario de Soldadura SENA
--- Rama: stage
+-- Rama: pre-production
+
